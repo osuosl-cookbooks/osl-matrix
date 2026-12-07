@@ -42,7 +42,6 @@ describe docker_container('chat_example_org-synapse-1') do
   it { should be_running }
   its('image') { should eq 'matrixdotorg/synapse:latest' }
   its('ports') { should match '8008->8008/tcp' }
-  its('ports') { should match '8448/tcp' }
 end
 
 describe command("docker inspect -f '{{.Config.Env}}' chat_example_org-synapse-1") do

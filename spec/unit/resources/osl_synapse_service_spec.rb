@@ -63,7 +63,6 @@ describe 'osl-matrix-test::synapse' do
           pg_username: nil,
           pg_password: nil,
           port: 8008,
-          fed_port: 8448,
           reg_key: 'this-is-my-secret',
           environment: {},
           tag: 'latest'

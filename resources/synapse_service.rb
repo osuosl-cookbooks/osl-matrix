@@ -12,7 +12,6 @@ property :config_matrix_irc, Hash, default: {}
 property :config_mjolnir, Hash, default: {}
 property :domain, String, name_property: true
 property :environment, Hash, default: {}
-property :fed_port, Integer, default: 8448
 property :irc_users_regex, String, default: '@as-irc_.*'
 property :key_github, String, sensitive: true
 property :mjolnir_password, String, sensitive: true
@@ -52,7 +51,6 @@ action :create do
     pg_username new_resource.pg_username
     pg_password new_resource.pg_password
     port new_resource.port
-    fed_port new_resource.fed_port
     reg_key new_resource.reg_key
     tag new_resource.tag
   end

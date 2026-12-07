@@ -155,7 +155,6 @@ describe 'osl-matrix-test::synapse-no-quick' do
                 image: matrixdotorg/synapse:latest
                 ports:
                 - 8008:8008
-                - 8448:8448
                 volumes:
                 - "/opt/synapse-chat.example.org:/data"
                 user: '1001:'
